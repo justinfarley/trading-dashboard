@@ -926,5 +926,45 @@
     "qty": 26,
     "price": 80.37,
     "penalty": 20.0
+  },
+  {
+    "timestamp": "2026-12-15 09:04:58 AM EST",
+    "action": "SELL",
+    "ticker": "MSFT",
+    "qty": 1,
+    "price": 434.88,
+    "penalty": 20.0
+  },
+  {
+    "timestamp": "2026-12-15 09:05:04 AM EST",
+    "action": "BUY",
+    "ticker": "WMT",
+    "qty": 9,
+    "price": 122.62,
+    "penalty": 20.0
+  },
+  {
+    "timestamp": "2026-12-15 09:05:06 AM EST",
+    "action": "BUY",
+    "ticker": "PG",
+    "qty": 20,
+    "price": 172.715,
+    "penalty": 20.0
+  },
+  {
+    "timestamp": "2026-12-15 09:05:08 AM EST",
+    "action": "SELL",
+    "ticker": "XOM",
+    "qty": 7,
+    "price": 151.23,
+    "penalty": 20.0
+  },
+  {
+    "timestamp": "2026-12-15 09:05:10 AM EST",
+    "action": "SELL",
+    "ticker": "TLT",
+    "qty": 42,
+    "price": 82.04,
+    "penalty": 20.0
   }
 ]
